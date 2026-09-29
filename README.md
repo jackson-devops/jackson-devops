@@ -12,5 +12,5 @@
 
 ###
 
-<p data-importer="text" align="left">Me chamo Jackson, sou sotero-recifense,<br><br>- 🔭 cientista de dados, atuo em educação; <br>- 📚 estudo linguagens em suas diversas modalidades;<br>- ⚡ e alterno meu tempo livre entre o terminal e o leitor de ebooks, em resumo.<br> - 🌎 Ah, converso sozinho no meu site pessoal, o <a href="https://jackson.jesus.nom.br" target="_blank" rel="noopener noreferrer">sitezinho</a>.</p>
+<p data-importer="text" align="left">Me chamo Jackson, sou sotero-recifense,<br><br>- 🔭 cientista de dados, atuo em educação; <br>- 📚 estudo linguagens em suas diversas modalidades;<br>- ⚡ e alterno meu tempo livre entre o terminal e o leitor de ebooks, em resumo.<br> - 🌎 Ah, converso sozinho no meu site pessoal, o <a href="https://meiotexto.blog.br" target="_blank" rel="noopener noreferrer">meiotexto</a>.</p>
 
